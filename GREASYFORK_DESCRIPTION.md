@@ -1,4 +1,4 @@
-# 🚀 LinkedIn Messaging Pro Layout Enhancement
+# 🚀 Lihuelworks' LinkedIn Messaging Pro Layout Enhancement
 
 **Transform LinkedIn's messaging experience with intelligent DOM manipulation and responsive design optimization**
 
