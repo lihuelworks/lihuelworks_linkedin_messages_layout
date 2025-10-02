@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         Lihuelworks' LinkedIn Messaging Pro Layout Enhancement
+// @name         Lihuelworks LinkedIn Messaging Pro Layout Enhancement
 // @namespace    https://github.com/lihuelworks/lihuelworks_linkedin_messages_layout
-// @version      2.2
+// @version      2.3
 // @description  Transform LinkedIn's messaging experience with intelligent DOM manipulation - removes sidebar for 40% more conversation space
 // @author       LihuelWorks
 // @match        https://www.linkedin.com/messaging*
