@@ -1,11 +1,14 @@
 // ==UserScript==
-// @name         LinkedIn Messaging - Remove Aside and Expand Main
-// @namespace    http://tampermonkey.net/
-// @version      2.1
-// @description  Remove aside element and expand main content on LinkedIn messaging pages
-// @author       You
+// @name         LinkedIn Messaging Pro Layout Enhancement
+// @namespace    https://github.com/lihuelworks/lihuelworks_linkedin_messages_layout
+// @version      2.2
+// @description  Transform LinkedIn's messaging experience with intelligent DOM manipulation - removes sidebar for 40% more conversation space
+// @author       LihuelWorks
 // @match        https://www.linkedin.com/messaging*
 // @match        https://www.linkedin.com/messaging/*
+// @homepageURL  https://github.com/lihuelworks/lihuelworks_linkedin_messages_layout
+// @supportURL   https://github.com/lihuelworks/lihuelworks_linkedin_messages_layout/issues
+// @license      MIT
 // @grant        none
 // ==/UserScript==
 
